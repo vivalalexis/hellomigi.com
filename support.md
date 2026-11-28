@@ -23,8 +23,8 @@ even when your iPhone is on Silent. If one clip sounds wrong, open the word and 
 **Report a problem with this item**.
 
 **How does the free trial work?**
-Annual Migi Plus starts with a 14-day free trial, through the App Store. Cancel at least a day
-before it ends and you won't be charged.
+Annual and Monthly Migi Plus start with a 14-day free trial for new subscribers, through the
+App Store. Cancel at least a day before it ends and you won't be charged.
 
 **I bought Plus on another device.**
 Open **Settings → Migi Plus → Restore purchases** in the app, signed in to the same Apple
