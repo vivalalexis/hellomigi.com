@@ -1,5 +1,6 @@
 ---
 title: Support
+description: "Add Migi to your Lock Screen or Apple Watch, restore or cancel Plus, move your progress to a new phone, or email a person who reads every message."
 ---
 
 # Migi Support

@@ -1,11 +1,12 @@
 ---
 title: Privacy Policy
+description: "What Migi collects and why. Your progress is stored in Sydney, usage stats can be switched off, and there are no ads, no tracking across apps and no data sold."
 ---
 
 
 # Migi Privacy Policy
 
-Last updated 19 November 2026
+Last updated 20 November 2026
 
 Migi ("Migi: Everyday Japanese" on the App Store) helps you pick up everyday Japanese on your
 iPhone, its widgets and your Apple Watch. You sign in so your progress follows you to any
@@ -116,9 +117,8 @@ Nothing is sent before you sign in or while you're signed out.
 
 **Your choice:**
 
-- **EU and EEA:** if your App Store country (or, when it can't be read, your iPhone's region) is
-  in the EU or EEA, statistics are **off** unless you choose "Share usage stats" during setup or
-  in Settings.
+- **EU and EEA:** if either your App Store country or your iPhone's region is in the EU or EEA,
+  statistics are **off** unless you choose "Share usage stats" during setup or in Settings.
 - **Everywhere else:** statistics are **on** to start with, and you can switch them off at any
   time in **Settings → Share usage stats**.
 - When they're off, the analytics software isn't started and nothing is sent, including

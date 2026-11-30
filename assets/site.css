@@ -33,9 +33,8 @@ body::before { content: ""; position: fixed; inset: 0; pointer-events: none; opa
 .small a { color: inherit; }
 img { max-width: 100%; height: auto; display: block; }
 
-/* Light assets in light mode, dark assets in dark mode (icon, wordmark, widgets, sun) */
-.dk { display: none !important; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .lt { display: none !important; } :root:not([data-theme="light"]) .dk { display: block !important; } }
+/* Light and dark assets are <picture> pairs, so only one downloads; the wrapper takes no box of its own */
+picture { display: contents; } picture source { display: none; }
 
 a { color: var(--ink); } a:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; border-radius: 6px; }
 .icon { border-radius: 22.37%; box-shadow: 0 0 0 1px var(--rule); }   /* iOS draws icons with ~22% rounded corners */
